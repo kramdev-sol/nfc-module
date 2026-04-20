@@ -1,5 +1,5 @@
 {
-  "name": "nfc-module",
+  "name": "@kramdev-sol/nfc-module",
   "version": "0.1.0",
   "description": "NFC module for sharing bypass Apple Wallet",
   "main": "build/index.js",

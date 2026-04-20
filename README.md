@@ -1,4 +1,4 @@
-# nfc-module
+# @kramdev-sol/nfc-module
 
 🚀 A React Native (Expo) module for seamless Peer-to-Peer NFC sharing via Host Card Emulation (HCE). 
 
@@ -17,7 +17,7 @@ Designed specifically to power IRL-first Web3 experiences, allowing users to sha
 ## Installation
 
 ```bash
-npm install nfc-module
+npm install @kramdev-sol/nfc-module
 ```
 
 ## Android Setup
