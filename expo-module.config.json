@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["NfcModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.nfcmodule.NfcModule"]
+  }
+}

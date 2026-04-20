@@ -1,0 +1,10 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "nfc-module": ["../src/index"],
+      "nfc-module/*": ["../src/*"]
+    }
+  }
+}
